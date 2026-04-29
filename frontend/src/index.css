@@ -1,0 +1,154 @@
+body {
+background-color: #f4f5f7;
+  font-family: Arial, sans-serif;
+color: #333;
+    margin: 0;
+  padding: 0
+}
+
+.wrp {
+  min-height: 100vh;
+    display: flex;
+flex-direction: column;
+  max-width: 1200px;
+    margin: 0 auto;
+padding: 20px
+}
+
+.hdr {
+    text-align: center;
+  padding: 20px 0;
+margin-bottom: 20px;
+    border-bottom: 2px solid #ccc
+}
+
+.hdr h1 {
+  color: #2563eb;
+    margin: 0 0 10px 0
+}
+
+.mn-cnt {
+    display: flex;
+  gap: 30px
+}
+
+@media (max-width: 850px) {
+  .mn-cnt {
+flex-direction: column;
+  }
+}
+
+.crd {
+  background: #fff;
+    padding: 25px;
+border: 1px solid #ddd;
+    border-radius: 8px;
+  flex: 1
+}
+
+.crd h2 {
+    margin-top: 0;
+  border-bottom: 1px solid #eee;
+padding-bottom: 10px;
+    color: #222
+}
+
+.i-grd {
+  display: flex;
+    flex-wrap: wrap;
+gap: 15px;
+    margin-bottom: 30px
+}
+
+.i-crd {
+    background: #f9f9f9;
+  border: 1px solid #ccc;
+padding: 15px;
+    width: 45%;
+  border-radius: 4px;
+box-sizing: border-box
+}
+
+.i-crd h3 {
+  margin: 0 0 5px 0;
+    font-size: 16px;
+  color: #2563eb
+}
+
+.i-crd p {
+    margin: 0;
+  font-size: 14px;
+color: #666
+}
+
+.f-grp {
+    margin-bottom: 15px
+}
+
+.f-grp label {
+  display: block;
+    font-weight: bold;
+margin-bottom: 5px
+}
+
+.f-grp input, .f-grp select {
+    width: 100%;
+  padding: 10px;
+border: 1px solid #bbb;
+    border-radius: 4px;
+  box-sizing: border-box
+}
+
+.s-btn {
+  background: #2563eb;
+    color: #fff;
+border: none;
+    padding: 12px;
+  width: 100%;
+font-weight: bold;
+    cursor: pointer;
+  border-radius: 4px
+}
+
+.msg-b {
+    background: #dcfce7;
+  color: #166534;
+padding: 15px;
+    text-align: center;
+  border-radius: 4px;
+margin-bottom: 20px;
+    border: 1px solid #bbf7d0
+}
+
+.tbl-w {
+  overflow-x: auto
+}
+
+.b-tbl {
+    width: 100%;
+  border-collapse: collapse;
+margin-top: 10px
+}
+
+.b-tbl th, .b-tbl td {
+  padding: 12px;
+    text-align: left;
+border-bottom: 1px solid #eee
+}
+
+.b-tbl th {
+    background: #f8f9fa
+}
+
+.emp {
+  color: #888;
+    font-style: italic
+}
+
+.ftr {
+    text-align: center;
+  padding: 20px;
+margin-top: auto;
+    color: #777;
+  border-top: 1px solid #ddd
+}
